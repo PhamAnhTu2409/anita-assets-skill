@@ -1,0 +1,30 @@
+{
+  "version": "v2",
+  "status": "Design alternative; v1 is retained and remains the existing default.",
+  "font": {
+    "family": "Pangolin",
+    "weight": 400,
+    "file": "fonts/Pangolin-Regular.ttf",
+    "fontUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/pangolin/Pangolin-Regular.ttf",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/pangolin/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/pangolin/OFL.txt",
+    "licenseFile": "fonts/OFL-pangolin.txt",
+    "license": "SIL OFL 1.1",
+    "sha256": "cf4f0a46704c7859d4943320fce6c6d06cc7dc450ef971c3676ef36f9f482299",
+    "binaryModified": false,
+    "vietnameseNameGlyphsVerified": true,
+    "downloadedAt": "2026-10-26"
+  },
+  "composition": {
+    "source": "../youtube-avatar/avatar-editable-text.svg",
+    "sourceSha256": "d6270e36c893d554ef47bd4cc76fc227fef96792fcd05420c1116e050f71c970",
+    "file": "composition.svg",
+    "sha256": "c5c250e5a25149bab972d6dc00768101c2a5b82606b589947653df9af931f299",
+    "change": "Removed only v1 lettering and changed composition document title/metadata; self-authored illustration paths unchanged."
+  },
+  "v1Reference": {
+    "file": "v1-reference.svg",
+    "sha256": "c58558dea36eb0e0922f70a7893bdbcc4d1fc9b89e366a19f5b49d9e88a317fa"
+  },
+  "process": "Original SVG illustration plus licensed handwriting font; no generative imagery and no changes to v1."
+}

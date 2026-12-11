@@ -1,0 +1,59 @@
+{
+  "purpose": "Handwriting fonts for Ngắm sao cùng Anita avatar; original binaries retained with matching OFL notices.",
+  "fonts": [
+    {
+      "key": "mali",
+      "family": "Mali",
+      "label": "Mali Bold",
+      "weight": 700,
+      "file": "Mali-Bold.ttf",
+      "repoDir": "mali",
+      "fontUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/mali/Mali-Bold.ttf",
+      "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/mali/METADATA.pb",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/mali/OFL.txt",
+      "licenseFile": "OFL-mali.txt",
+      "license": "SIL OFL 1.1",
+      "downloadedAt": "2026-10-26",
+      "sha256": "3e2f421036c3f91eb5ef34650a5cd2116c737a542147769437a9856a455d4462",
+      "bytes": 112176,
+      "binaryModified": false,
+      "channelNameGlyphsVerified": true
+    },
+    {
+      "key": "itim",
+      "family": "Itim",
+      "label": "Itim",
+      "weight": 400,
+      "file": "Itim-Regular.ttf",
+      "repoDir": "itim",
+      "fontUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/itim/Itim-Regular.ttf",
+      "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/itim/METADATA.pb",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/itim/OFL.txt",
+      "licenseFile": "OFL-itim.txt",
+      "license": "SIL OFL 1.1",
+      "downloadedAt": "2026-10-26",
+      "sha256": "9164d7eb92ca717b53b07193e3445c96782222d24215151b8d2851b576b17645",
+      "bytes": 371384,
+      "binaryModified": false,
+      "channelNameGlyphsVerified": true
+    },
+    {
+      "key": "patrick-hand",
+      "family": "Patrick Hand",
+      "label": "Patrick Hand",
+      "weight": 400,
+      "file": "PatrickHand-Regular.ttf",
+      "repoDir": "patrickhand",
+      "fontUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/PatrickHand-Regular.ttf",
+      "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/METADATA.pb",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/OFL.txt",
+      "licenseFile": "OFL-patrick-hand.txt",
+      "license": "SIL OFL 1.1",
+      "downloadedAt": "2026-10-26",
+      "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+      "bytes": 214772,
+      "binaryModified": false,
+      "channelNameGlyphsVerified": true
+    }
+  ]
+}

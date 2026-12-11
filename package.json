@@ -1,0 +1,18 @@
+{
+  "name": "anita-assets-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill tạo asset nhân vật Anita 100% vector SVG (Style A tối giản, Comic Volumetric siêu anh hùng, và Avatar kênh v1/v2). Không Gen AI, không auto-trace.",
+  "scripts": {
+    "draw": "node scripts/draw-anita.mjs",
+    "draw:svg": "node scripts/draw-anita.mjs --svg-only",
+    "draw:comic": "node scripts/draw-anita-comic.mjs",
+    "draw:comic:svg": "node scripts/draw-anita-comic.mjs --svg-only",
+    "draw:avatar": "node scripts/draw-channel-avatar.mjs",
+    "draw:avatar:v2": "node scripts/draw-channel-avatar-v2.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}
